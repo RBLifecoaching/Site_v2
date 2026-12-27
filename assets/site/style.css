@@ -138,6 +138,7 @@ html{overflow-x:clip}
 .rv .barre nav a[aria-current]{text-decoration:underline;text-decoration-color:#B98A4A;text-decoration-thickness:2px;text-underline-offset:.35em}
 /* articles et textes légaux */
 .rv .texte{padding:clamp(48px,6vw,80px) 0 clamp(56px,7vw,90px)}.rv .texte p,.rv .texte li{color:var(--texte)}.rv .texte h2{font-size:clamp(29px,3.4vw,40px);margin:1.5em 0 .55em}.rv .texte h3{margin:1.4em 0 .5em}.rv .texte strong{color:var(--nuit)}
+.rv .texte h2 strong,.rv .texte h3 strong{font-weight:inherit}
 .rv .texte>:first-child{margin-top:0}.rv .texte ul,.rv .texte ol{padding-left:1.2em;margin:0 0 1em}.rv .texte li{margin-bottom:8px}.rv .texte p,.rv .texte li{overflow-wrap:anywhere}
 .rv .texte blockquote{margin:1.4em 0;padding:0;border:0;font:400 clamp(24px,2.5vw,31px)/1.3 "DM Serif Display",serif;color:var(--nuit)}
 .rv .texte figure{margin:32px 0}.rv .texte figure img,.rv .couverture img{width:100%;height:auto;border-radius:28px}.rv .couverture{padding-top:clamp(32px,4vw,56px)}.rv .couverture img{max-height:560px;object-fit:cover}
