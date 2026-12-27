@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /studio/
+Sitemap: https://je-reussis-ma-transition.com/sitemap.xml
